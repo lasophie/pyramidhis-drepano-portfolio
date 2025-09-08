@@ -1,0 +1,88 @@
+/*
+ * Contient les scripts CSS de l'interface de création des dossiers patients
+*/
+
+.card-header-div{
+    color: rgb(14, 133, 133);
+    border-bottom: 3.5px solid rgb(228, 224, 224);
+    height: 50px;
+}
+
+.card-header-div .icon-container {
+    padding: 15px;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+
+/* Input field */
+.select2-selection__rendered {
+    /* background-color: cyan; */
+ }
+
+/* Around the search field */
+.select2-search {
+    /* background-color: cyan; */
+}
+
+/* Search field */
+.select2-search input {
+    /* border: 1px solid red;  */
+ }
+
+/* Each result */
+.select2-results {
+    /* background-color: cyan; */
+ }
+
+/* Higlighted (hover) result */
+.select2-results__option--highlighted {
+    /* background-color: cyan; */
+ }
+
+ .select2-container--default .select2-selection--single .select2-selection__rendered{
+    /* background-color: cyan; */
+ }
+
+.select2-results__option--highlighted {
+    background-color: rgb(22, 180, 180)! important;
+}
+
+/* Selected option */
+.select2-results__option[aria-selected=true] {
+    background-color: rgb(164, 207, 207) !important;
+}
+
+.form-row .form-group label {
+    font-size: 15px;
+}
+
+
+.form-control {
+    font-size: 19px !important; 
+    border: 1px solid rgb(206, 202, 202) !important;
+}
+
+.form-control:focus {
+    border: 1px solid rgb(17, 207, 221) !important;
+}
+
+.select2 {
+    font-size: 19px; 
+    border-radius: 5px;
+    border: 1px solid rgb(206, 202, 202) !important;
+}
+
+.select2:focus {
+    border: 1px solid rgb(17, 207, 221) !important;
+}
+ 
+
+    .required-label::after {
+        content: '*';
+        color: #dc3545; /* Rouge Bootstrap */
+        font-size: 14,5px;
+    }
+    .required-label {
+        font-size: 14px;
+    }

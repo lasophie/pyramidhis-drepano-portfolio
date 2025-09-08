@@ -1,0 +1,107 @@
+/*
+ * Contient les scripts CSS de la liste des dossiers patients
+*/
+
+.card-header-div {
+    color: rgb(14, 133, 133);
+    border-bottom: 3.5px solid rgb(228, 224, 224);
+    height: 50px;
+}
+
+.card-header-div .icon-container {
+    padding: 15px;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.view-infos-dossier-patient-zone .icon-container{
+    color: rgb(14, 133, 133);
+    padding-left: 15px;
+    font-weight: bold;
+    box-shadow: none;
+}
+
+
+
+
+
+
+.table-responsive tbody div {
+	height: 26px;
+	overflow: hidden;
+}
+
+
+.table-responsive tbody .col-numero_dossier{
+    min-width: 130px;
+}
+
+.table-responsive tbody .col-nom{
+    min-width: 105px;
+}
+
+.table-responsive tbody .col-prenom{
+    min-width: 125px;
+}
+
+.table-responsive tbody .col-date-naissance{
+    min-width: 120px;
+}
+
+.table-responsive tbody .col-adresse{
+    min-width: 105px;
+}
+
+.table-responsive tbody div{
+    min-width: 105px;
+}
+
+.select2-results__option--highlighted {
+    background-color: rgb(22, 180, 180)! important;
+}
+
+/* Selected option */
+.select2-results__option[aria-selected=true] {
+   background-color: rgb(164, 207, 207) !important;
+}
+
+.select2-selection--multiple .select2-selection__choice {
+    background-color: rgb(22, 180, 180)! important;
+}
+
+.view-primary{
+    color: rgb(22, 180, 180);
+}
+
+.tab-content .tab-pane .row p{
+    font-size: 16px;
+}
+
+#view_all_prenom_nom, #view_some_prenom_nom {
+    color: rgb(22, 180, 180);
+    font-weight: bold;
+}
+
+.card-header h4 span, .card-header .color-primary{
+    color: rgb(14, 133, 133);
+}
+
+#etat-civil-some-detail .table-responsive {
+    padding-left: 15px;
+    margin-top: -15px;
+}
+
+.card-header .title-header {
+    width: 15px;
+    width: 70%;
+    padding-left: 7px;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.input-constantes .form-control {
+    text-align: right;
+    font-weight: bold;
+}
